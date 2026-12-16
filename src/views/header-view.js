@@ -2,7 +2,7 @@ import { h, text } from 'hyperapp'
 
 export const HeaderView = () =>
   h('header', {}, [
-    h('h2', {}, text('todo app')),
+    h('h2', {}, text('todo app (Ship audit test)')),
     h('p', {}, [
       h('em', {}, h('small', {}, text('tap text to edit todo'))),
       text(' '),
